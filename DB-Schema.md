@@ -8,7 +8,7 @@
 	test_cases: Array # has many relationships
     }
 
-use_case {
+    use_case {
 	title: String
 	preconditions: String
 	steps: String
@@ -17,9 +17,9 @@ use_case {
 	priority: String
 	identifier: String
 	project_id: ObjectId
-}
+    }
 
-test_case {
+    test_case {
 	identifier: String
 	title: String
 	steps: String
@@ -27,35 +27,35 @@ test_case {
 	postconditions: String
 	use_cases: Array
 	requirements: Array
-}
+    }
 
-issue {
+    issue {
 	title: String
 	label: String
 	status: integer
 	comments: String
-}
+    }
 
-requirement {
+    requirement {
 	title: String
 	description: String
 	identifier: String
 	priority: integer
-}
+    }
 
-test_run {
+    test_run {
 	date: Date
 	summary: ObjectId # has one relationship
 	report: ObjectId # has many relationship
-}
+    }
 
-summary {
-	passed: integer
-	failed: integer
-	skiped: integer
-	total: integer
-	test_run_id: ObjectId
-}
+    summary {
+        passed: integer
+        failed: integer
+        skiped: integer
+        total: integer
+        test_run_id: ObjectId
+    }
 
 report {
 	test_case: String
