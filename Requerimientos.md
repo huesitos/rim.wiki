@@ -45,7 +45,7 @@ El usuario podrá crear un issue completando un formulario donde se pida: títul
 * RF23 Los tipos de issue pueden ser: mejora y error.
 * RF24 Los tipos de estados son: abierto (1), trabajando (2), cerrado (3).
 
-* Correr casos de prueba
+**Correr casos de prueba**
 El usuario podrá correr los casos de prueba que quiera, indicar si pasaron, fallaron o saltarlos, y se generará un reporte final del resultado de la corrida. Si un caso de prueba falla, el usuario deberá crear uno o más errores.
 
 * RF25 Un caso de prueba puede resultar pasado, fallado o saltado.
