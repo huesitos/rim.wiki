@@ -1,4 +1,3 @@
 Welcome to the rim wiki!
 
-Requirements
-DB schema
+[Requerimientos](https://github.com/huesitos/rim/wiki/Requerimientos)
